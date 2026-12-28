@@ -10,7 +10,9 @@ DATABASE_URL = os.getenv("DATABASE_URL", "sqlite:///./polyquant.db")
 
 # Use psycopg v3 driver for Postgres (compatible with Python 3.14 on Render).
 # psycopg2-binary lacks Python 3.14 wheels; psycopg[binary] ships them.
-if DATABASE_URL.startswith("postgresql://"):
+if DATABASE_URL.startswith("postgres://"):
+    DATABASE_URL = DATABASE_URL.replace("postgres://", "postgresql+psycopg://", 1)
+elif DATABASE_URL.startswith("postgresql://"):
     DATABASE_URL = DATABASE_URL.replace("postgresql://", "postgresql+psycopg://", 1)
 
 # For Supabase Postgres we need psycopg; for local dev, sqlite works out of the box.
