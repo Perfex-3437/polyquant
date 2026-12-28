@@ -1,5 +1,7 @@
 """PolyQuant backend — FastAPI entry point for Render."""
 import asyncio
+from dotenv import load_dotenv
+load_dotenv()
 import logging
 import os
 
