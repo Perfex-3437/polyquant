@@ -1,0 +1,35 @@
+{
+  "mcp": {
+    "servers": {
+      "deskdive": {
+        "command": [
+          "/home/perfect/.local/bin/deskdive",
+          "mcp"
+        ],
+        "type": "local"
+      }
+    }
+  }
+},
+
+{
+  "$schema": "https://opencode.ai/config.json",
+  "default_agent": "plan",
+  "model": "groq/openai/gpt-oss-120b",
+  "small_model": "groq/openai/gpt-oss-20b",
+  "agents": {
+    "plan": {
+      "model": "groq/qwen/qwen3.8-27b",
+      "steps": 15
+    },
+    "build": {
+      "model": "groq/openai/gpt-oss-120b",
+      "steps": 20
+    },
+    "explore": {
+      "model": "groq/qwen/qwen3.8-27b",
+      "steps": 10
+    }
+  }
+}
+

@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-poly-dark text-slate-100;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-poly-card border border-slate-800/50 rounded-2xl p-6 backdrop-blur-md shadow-lg;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl font-semibold text-white bg-gradient-to-r from-poly-accent to-poly-accent2 hover:from-poly-accent hover:to-poly-accent2/90 transition-all duration-200 transform hover:scale-[1.02] active:scale-95 shadow-lg shadow-poly-accent/25;
+  }
+
+  .btn-ghost {
+    @apply inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl font-semibold text-slate-300 bg-slate-900/50 border border-slate-700/60 hover:bg-slate-800 hover:text-white transition-all duration-200 active:scale-95;
+  }
+
+  .input-field {
+    @apply w-full px-4 py-3 rounded-xl bg-slate-900/60 border border-slate-700/60 text-slate-200 placeholder-slate-500 focus:outline-none focus:border-poly-accent focus:ring-1 focus:ring-poly-accent transition-all duration-200;
+  }
+
+  .badge {
+    @apply inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-semibold border;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}

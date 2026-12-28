@@ -1,0 +1,13 @@
+{
+  "mcp": {
+    "servers": {
+      "deskdive": {
+        "command": [
+          "/home/perfect/.local/bin/deskdive",
+          "mcp"
+        ],
+        "type": "local"
+      }
+    }
+  }
+}
