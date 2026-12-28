@@ -11,6 +11,7 @@ python-dateutil==2.9.0.post0
 python-dotenv==1.0.1
 apscheduler==3.10.4
 fuzzywuzzy==0.18.0
-python-Levenshtein==0.25.0
+# python-Levenshtein removed: fuzzywuzzy falls back to pure Python difflib
+# (Levenshtein requires C compilation that fails on Render Free Tier)
 # Optional: Supabase client if using Supabase directly
 # supabase==2.3.0
